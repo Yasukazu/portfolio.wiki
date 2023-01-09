@@ -2,4 +2,4 @@
 
 ## Current problems:
 1. footer text is too small
-2. header uses excessive height
+2. header occupies excessive height for narrow screen
