@@ -1,7 +1,7 @@
 ```css
 counter-reset: article 1;
-h2::before {
+article > h3::before {
   counter-increment: article;
-  content: "Article " counter(article) ": ";
+  content: "A-" counter(article) ": ";
 }
 ```
